@@ -1,0 +1,25 @@
+{
+  "name": "coding-slides",
+  "version": "1.0.0",
+  "description": "Le slide di teoria del modulo «Coding e Prompt Engineering» di ITS Incom.",
+  "homepage": "https://itsincom.github.io/coding-slides/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ITSIncom/coding-slides.git"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export --wait 1000"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.1.0",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.45"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.65.0"
+  }
+}

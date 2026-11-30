@@ -1,0 +1,400 @@
+:root {
+  --slidev-theme-primary: #0f766e;
+  --accent: #0f766e;
+  --accent-soft: rgba(15, 118, 110, 0.09);
+  --warn: #b45309;
+  --warn-soft: rgba(180, 83, 9, 0.1);
+}
+
+html.dark {
+  --slidev-theme-primary: #2dd4bf;
+  --accent: #2dd4bf;
+  --accent-soft: rgba(45, 212, 191, 0.1);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.1);
+}
+
+.slidev-layout {
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.slidev-layout h1 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.1rem;
+}
+
+.slidev-layout h1 + p {
+  opacity: 1;
+}
+
+.slidev-layout h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  opacity: 0.75;
+  margin-bottom: 0.4rem;
+}
+
+.slidev-layout strong {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.slidev-layout li {
+  margin-top: 0.25rem;
+}
+
+.slidev-layout table {
+  font-size: 0.92rem;
+}
+
+.slidev-layout th {
+  font-weight: 650;
+  text-align: left;
+}
+
+.slidev-layout td,
+.slidev-layout th {
+  padding: 0.4rem 0.7rem;
+}
+
+.slidev-layout blockquote {
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-size: 1.15rem;
+}
+
+/* Copertina e separatori di capitolo */
+.slidev-layout.cover h1,
+.slidev-layout.section h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+}
+
+.slidev-layout.section h1 {
+  color: var(--accent);
+}
+
+.slidev-layout.section p {
+  font-size: 1.25rem;
+  opacity: 0.7;
+}
+
+/* Due colonne affiancate (tipicamente C | TypeScript) */
+.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Etichetta del linguaggio */
+.tag {
+  display: inline-block;
+  font-family: var(--slidev-code-font-family, monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  color: #fff;
+  background: #64748b;
+}
+
+.tag.c {
+  background: #5c6bc0;
+}
+
+.tag.ts {
+  background: #3178c6;
+}
+
+.tag.sh {
+  background: #475569;
+}
+
+/* Riquadri di nota */
+.note,
+.warn {
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.55rem 1rem;
+  margin-top: 0.9rem;
+  font-size: 0.97rem;
+}
+
+.note p,
+.warn p {
+  margin: 0;
+}
+
+.warn {
+  border-left-color: var(--warn);
+  background: var(--warn-soft);
+}
+
+.warn strong {
+  color: var(--warn);
+}
+
+/* Indice */
+.toc {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem 2.5rem;
+  margin-top: 1.5rem;
+  font-size: 1.15rem;
+}
+
+.toc a {
+  border-bottom: none !important;
+}
+
+.toc span {
+  font-family: var(--slidev-code-font-family, monospace);
+  color: var(--accent);
+  margin-right: 0.7rem;
+  font-size: 0.95rem;
+}
+
+/* Numeri e bit in evidenza */
+.big {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--accent);
+}
+
+.muted {
+  opacity: 0.65;
+  font-size: 0.92rem;
+}
+
+/* ───────────── Rifiniture grafiche ───────────── */
+
+:root {
+  --accent-2: #6366f1;
+  --line: rgba(100, 116, 139, 0.25);
+}
+
+html.dark {
+  --accent-2: #a5b4fc;
+}
+
+/* Sfondo delle slide di contenuto: un alone leggero negli angoli */
+.slidev-layout:not(.cover) {
+  background:
+    radial-gradient(circle at 100% 0%, var(--accent-soft), transparent 38%),
+    radial-gradient(circle at 0% 100%, rgba(99, 102, 241, 0.06), transparent 35%);
+  padding-bottom: 2.8rem;
+}
+
+/* Titoli con sottolineatura sfumata */
+.slidev-layout:not(.cover) h1::after {
+  content: '';
+  display: block;
+  width: 3.2rem;
+  height: 4px;
+  margin-top: 0.45rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+.slidev-layout:not(.cover) h1 {
+  margin-bottom: 0.8rem;
+}
+
+.slidev-layout li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Codice */
+.slidev-layout .slidev-code {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+.slidev-layout :not(pre) > code {
+  background: var(--accent-soft);
+  border-radius: 5px;
+  padding: 0.1em 0.4em;
+}
+
+/* Tabelle: bordo arrotondato, intestazione in tinta, righe alternate */
+.slidev-layout table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.slidev-layout th {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.slidev-layout th:empty {
+  padding: 0;
+}
+
+.slidev-layout tr,
+.slidev-layout td,
+.slidev-layout th {
+  border: none;
+}
+
+.slidev-layout tbody tr + tr td,
+.slidev-layout thead + tbody tr:first-child td {
+  border-top: 1px solid var(--line);
+}
+
+.slidev-layout tbody tr:nth-child(even) td {
+  background: rgba(100, 116, 139, 0.05);
+}
+
+/* Riquadri */
+.note,
+.warn {
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.big {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+/* Copertine e apertura dei capitoli (con immagine di sfondo casuale) */
+.slidev-layout.cover {
+  background-color: #0f172a; /* se l'immagine non si carica */
+  padding-left: 4.5rem;
+  padding-right: 4.5rem;
+}
+
+.slidev-layout.cover h1 {
+  color: #fff;
+  font-size: 3.4rem;
+  font-weight: 800;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+}
+
+.slidev-layout.cover p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+}
+
+.slidev-layout.cover strong {
+  color: #5eead4;
+}
+
+.slidev-layout.cover .muted {
+  opacity: 0.8;
+}
+
+.kicker {
+  display: inline-block;
+  font-family: var(--slidev-code-font-family, monospace);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #0f172a;
+  background: #5eead4;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1.1rem;
+}
+
+.slidev-layout.cover blockquote {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(6px);
+  border-left-color: #5eead4;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 1.2rem 1.6rem;
+  text-align: left;
+  max-width: 44rem;
+  margin: 1.5rem auto 0;
+}
+
+.slidev-layout.cover blockquote p {
+  font-size: inherit;
+  opacity: 1;
+}
+
+/* Piè di pagina: capitolo, numero di slide, barra di avanzamento */
+.deck-footer {
+  position: absolute;
+  left: 3.5rem;
+  right: 3.5rem;
+  bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.deck-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+/* Titoli che contengono codice: niente riquadro */
+.slidev-layout h1 code {
+  background: none !important;
+  padding: 0 !important;
+  font-size: 0.95em;
+}
+
+/* Velo scuro a sinistra sulle copertine: il testo resta leggibile su qualsiasi foto */
+.slidev-layout.cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.25) 70%, transparent);
+}
+
+.slidev-layout.cover.text-center::before {
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.slidev-layout.cover > div {
+  position: relative;
+  z-index: 1;
+}
+
+/* Le emoji dentro un testo sfumato (.big) devono restare a colori */
+.emoji {
+  color: var(--accent-2);
+  -webkit-text-fill-color: var(--accent-2);
+}
+
+/* Niente legature nel codice: `<=`, `!=`, `==` devono restare due caratteri distinti */
+code,
+pre,
+kbd,
+.slidev-code,
+.slidev-code *,
+.tag,
+.kicker {
+  font-variant-ligatures: none !important;
+  font-feature-settings: 'liga' 0, 'calt' 0 !important;
+}
